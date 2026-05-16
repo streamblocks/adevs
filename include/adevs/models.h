@@ -128,6 +128,7 @@ class pin_t {
     /// @param src  The pin to compare against.
     /// @return True if this pin has a larger identity, false otherwise.
     bool operator>(pin_t const &src) const { return (id > src.id); }
+    int get_id() const { return id; }
 
   private:
     static std::atomic<int> atom;
